@@ -1,0 +1,116 @@
+{
+  "about": {
+    "fullName": "[Your Full Name]",
+    "headline": "[Your Professional Title, e.g., Full-Stack Software Engineer]",
+    "tagline": "[A concise one-sentence headline summarizing your focus and strengths.]",
+    "bio": [
+      "[Paragraph 1: Introduce your background, core areas of expertise, and what kind of work you enjoy building or solving.]",
+      "[Paragraph 2 (Optional): Share your current focus, key domains you have worked in, or what you are looking for next.]"
+    ],
+    "location": "[City, Country]",
+    "availability": "[e.g., Open to full-time opportunities]",
+    "resumeUrl": ""
+  },
+  "experience": [
+    {
+      "id": "exp-1",
+      "role": "[Job Title / Position]",
+      "company": "[Company or Organization Name]",
+      "location": "[City, Country / Remote]",
+      "period": "[Start Month Year – End Month Year / Present]",
+      "summary": "[One-sentence overview of your role and team scope.]",
+      "highlights": [
+        "[Achievement or responsibility #1 — describe what you built, improved, or led.]",
+        "[Achievement or responsibility #2 — include measurable outcomes where applicable.]"
+      ],
+      "technologies": ["[Technology 1]", "[Technology 2]", "[Technology 3]"]
+    },
+    {
+      "id": "exp-2",
+      "role": "[Previous Role / Internship]",
+      "company": "[Previous Organization Name]",
+      "location": "[City, Country / Remote]",
+      "period": "[Start Month Year – End Month Year]",
+      "summary": "[One-sentence overview of your responsibilities in this role.]",
+      "highlights": [
+        "[Achievement or responsibility #1]",
+        "[Achievement or responsibility #2]"
+      ],
+      "technologies": ["[Technology 1]", "[Technology 2]"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "[Project Title #1]",
+      "period": "[Year or Date Range]",
+      "description": "[Brief description of the project, the problem it solves, and your specific contribution.]",
+      "highlights": [
+        "[Key technical decision, architecture detail, or result.]"
+      ],
+      "techStack": ["[Tech 1]", "[Tech 2]", "[Tech 3]"],
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "id": "proj-2",
+      "title": "[Project Title #2]",
+      "period": "[Year or Date Range]",
+      "description": "[Brief description of the project, its purpose, and how it was built.]",
+      "highlights": [
+        "[Key feature or engineering takeaway.]"
+      ],
+      "techStack": ["[Tech 1]", "[Tech 2]", "[Tech 3]"],
+      "liveUrl": "",
+      "repoUrl": ""
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "items": ["[Language 1]", "[Language 2]", "[Language 3]"]
+    },
+    {
+      "category": "Frameworks & Libraries",
+      "items": ["[Framework 1]", "[Framework 2]", "[Framework 3]"]
+    },
+    {
+      "category": "Tools & Cloud",
+      "items": ["[Tool 1]", "[Tool 2]", "[Tool 3]"]
+    },
+    {
+      "category": "Core Competencies",
+      "items": ["[Competency 1]", "[Competency 2]"]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "degree": "[Degree & Major, e.g., B.S. in Computer Science]",
+      "institution": "[University or Institution Name]",
+      "location": "[City, Country]",
+      "period": "[Start Year – End Year]",
+      "details": [
+        "[Optional: Relevant coursework, honors, thesis topic, or academic achievements.]"
+      ]
+    }
+  ],
+  "contact": {
+    "email": "[your.email@example.com]",
+    "phone": "",
+    "location": "[City, Country]",
+    "linkedin": "",
+    "github": "",
+    "website": ""
+  },
+  "chatbot": {
+    "assistantName": "Portfolio AI Assistant",
+    "welcomeMessage": "Hello! Ask me anything about the background, education, skills, projects, or experience listed in this CV.",
+    "suggestedQuestions": [
+      "Summarize the overall background and experience.",
+      "What are the main technical skills?",
+      "Tell me more about the featured projects.",
+      "What is the educational background?"
+    ]
+  }
+}
