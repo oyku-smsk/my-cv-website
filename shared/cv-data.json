@@ -1,116 +1,147 @@
+
 {
   "about": {
-    "fullName": "[Your Full Name]",
-    "headline": "[Your Professional Title, e.g., Full-Stack Software Engineer]",
-    "tagline": "[A concise one-sentence headline summarizing your focus and strengths.]",
+    "fullName": "Öykü Şimşek",
+    "headline": "Management Information Systems Student",
+    "tagline": "Exploring the intersection of business, technology and marketing.",
     "bio": [
-      "[Paragraph 1: Introduce your background, core areas of expertise, and what kind of work you enjoy building or solving.]",
-      "[Paragraph 2 (Optional): Share your current focus, key domains you have worked in, or what you are looking for next.]"
+      "I am a third-year Management Information Systems student at Boğaziçi University with hands-on experience in React development and data visualization using Grafana. My academic background combines business and technology, supported by additional training in digital marketing, social media advertising and performance analytics.",
+      "I am interested in digital marketing, brand management and exploring how technology and data can create new opportunities for businesses. I enjoy learning new tools, working collaboratively and developing practical solutions."
     ],
-    "location": "[City, Country]",
-    "availability": "[e.g., Open to full-time opportunities]",
+    "location": "Sarıyer, Istanbul, Türkiye",
+    "availability": "Open to mandatory internship opportunities",
     "resumeUrl": ""
   },
-  "experience": [
-    {
-      "id": "exp-1",
-      "role": "[Job Title / Position]",
-      "company": "[Company or Organization Name]",
-      "location": "[City, Country / Remote]",
-      "period": "[Start Month Year – End Month Year / Present]",
-      "summary": "[One-sentence overview of your role and team scope.]",
-      "highlights": [
-        "[Achievement or responsibility #1 — describe what you built, improved, or led.]",
-        "[Achievement or responsibility #2 — include measurable outcomes where applicable.]"
-      ],
-      "technologies": ["[Technology 1]", "[Technology 2]", "[Technology 3]"]
-    },
-    {
-      "id": "exp-2",
-      "role": "[Previous Role / Internship]",
-      "company": "[Previous Organization Name]",
-      "location": "[City, Country / Remote]",
-      "period": "[Start Month Year – End Month Year]",
-      "summary": "[One-sentence overview of your responsibilities in this role.]",
-      "highlights": [
-        "[Achievement or responsibility #1]",
-        "[Achievement or responsibility #2]"
-      ],
-      "technologies": ["[Technology 1]", "[Technology 2]"]
-    }
-  ],
+  "experience": [],
   "projects": [
     {
       "id": "proj-1",
-      "title": "[Project Title #1]",
-      "period": "[Year or Date Range]",
-      "description": "[Brief description of the project, the problem it solves, and your specific contribution.]",
+      "title": "Grafana Data Visualization Dashboard",
+      "period": "Course Project",
+      "description": "Developed a data visualization dashboard using HTML, CSS and JavaScript, supported by a backend service. Integrated Grafana to create interactive charts and visualize monitoring data.",
       "highlights": [
-        "[Key technical decision, architecture detail, or result.]"
+        "Integrated Grafana for interactive data visualization.",
+        "Combined frontend technologies with a backend service."
       ],
-      "techStack": ["[Tech 1]", "[Tech 2]", "[Tech 3]"],
+      "techStack": ["HTML", "CSS", "JavaScript", "Grafana"],
       "liveUrl": "",
       "repoUrl": ""
     },
     {
       "id": "proj-2",
-      "title": "[Project Title #2]",
-      "period": "[Year or Date Range]",
-      "description": "[Brief description of the project, its purpose, and how it was built.]",
+      "title": "Task Manager Application",
+      "period": "Course Project",
+      "description": "Developed a task management application using React, featuring task creation and deletion with a clean and user-friendly interface.",
       "highlights": [
-        "[Key feature or engineering takeaway.]"
+        "Implemented task creation and deletion features.",
+        "Used React to build a component-based user interface."
       ],
-      "techStack": ["[Tech 1]", "[Tech 2]", "[Tech 3]"],
+      "techStack": ["React", "JavaScript"],
       "liveUrl": "",
       "repoUrl": ""
+    },
+    {
+      "id": "proj-3",
+      "title": "React Data Flow and Component Architecture",
+      "period": "Course Project",
+      "description": "Developed a React application using component-based architecture, reusable components and structured state management.",
+      "highlights": [
+        "Applied reusable component structures.",
+        "Organized application state to maintain clear data flow."
+      ],
+      "techStack": ["React", "JavaScript"],
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "id": "proj-4",
+      "title": "AI-Powered CV Website",
+      "period": "2026",
+      "description": "Developed a personal portfolio website featuring an AI chatbot that can answer questions about my education, projects, skills and career interests.",
+      "highlights": [
+        "Built a responsive frontend using React and TypeScript.",
+        "Integrated Google's Gemini API into an AI chatbot.",
+        "Developed a backend with Node.js and Express.",
+        "Deployed the website using Render."
+      ],
+      "techStack": ["React", "TypeScript", "Node.js", "Express", "Gemini API", "Tailwind CSS"],
+      "liveUrl": "https://cv-frontend-wov3.onrender.com",
+      "repoUrl": "https://github.com/oyku-smsk/my-cv-website"
     }
   ],
   "skills": [
     {
-      "category": "Languages",
-      "items": ["[Language 1]", "[Language 2]", "[Language 3]"]
+      "category": "Programming Languages",
+      "items": ["HTML", "CSS", "Java", "JavaScript", "Python", "SQL", "TypeScript"]
     },
     {
       "category": "Frameworks & Libraries",
-      "items": ["[Framework 1]", "[Framework 2]", "[Framework 3]"]
+      "items": ["React", "Node.js", "Express", "Tailwind CSS"]
     },
     {
-      "category": "Tools & Cloud",
-      "items": ["[Tool 1]", "[Tool 2]", "[Tool 3]"]
+      "category": "Tools & Technologies",
+      "items": ["Grafana", "SPSS", "Microsoft Excel", "Visual Studio Code", "Terminal", "Git", "GitHub", "Render"]
+    },
+    {
+      "category": "Marketing & Analytics",
+      "items": ["Social Media Advertising", "Digital Marketing", "Performance Analytics", "Data Visualization"]
     },
     {
       "category": "Core Competencies",
-      "items": ["[Competency 1]", "[Competency 2]"]
+      "items": ["Communication", "Teamwork", "Problem Solving", "Creativity", "Adaptability"]
     }
   ],
   "education": [
     {
       "id": "edu-1",
-      "degree": "[Degree & Major, e.g., B.S. in Computer Science]",
-      "institution": "[University or Institution Name]",
-      "location": "[City, Country]",
-      "period": "[Start Year – End Year]",
+      "degree": "Bachelor's Degree in Management Information Systems",
+      "institution": "Boğaziçi University",
+      "location": "Istanbul, Türkiye",
+      "period": "September 2023 – June 2028",
       "details": [
-        "[Optional: Relevant coursework, honors, thesis topic, or academic achievements.]"
+        "Third-year student",
+        "Academic background combining business and technology"
+      ]
+    },
+    {
+      "id": "edu-2",
+      "degree": "High School Education",
+      "institution": "Tofaş Science High School",
+      "location": "Bursa, Türkiye",
+      "period": "September 2022 – June 2023",
+      "details": [
+        "Ranked 781th among more than 3 million candidates in Türkiye's University Entrance Examination (YKS)."
+      ]
+    },
+    {
+      "id": "edu-3",
+      "degree": "High School Education",
+      "institution": "Çapa Science High School",
+      "location": "Istanbul, Türkiye",
+      "period": "September 2019 – June 2022",
+      "details": [
+        "Completed three years of high school education."
       ]
     }
   ],
   "contact": {
-    "email": "[your.email@example.com]",
+    "email": "oykusmsk05@gmail.com",
     "phone": "",
-    "location": "[City, Country]",
-    "linkedin": "",
-    "github": "",
-    "website": ""
+    "location": "Sarıyer, Istanbul, Türkiye",
+    "linkedin": "https://www.linkedin.com/in/%C3%B6yk%C3%BC-%C5%9Fim%C5%9Fek-992127285/",
+    "github": "https://github.com/oyku-smsk",
+    "website": "https://cv-frontend-wov3.onrender.com"
   },
   "chatbot": {
-    "assistantName": "Portfolio AI Assistant",
-    "welcomeMessage": "Hello! Ask me anything about the background, education, skills, projects, or experience listed in this CV.",
+    "assistantName": "Öykü's AI Assistant",
+    "welcomeMessage": "Hi! I'm Öykü's AI assistant. Feel free to ask me about her education, projects, skills, certificates or career interests.",
     "suggestedQuestions": [
-      "Summarize the overall background and experience.",
-      "What are the main technical skills?",
-      "Tell me more about the featured projects.",
-      "What is the educational background?"
+      "Tell me about Öykü's academic background.",
+      "What projects has she worked on?",
+      "What are her marketing and technical skills?",
+      "What certificates and training has she completed?",
+      "What languages does she speak?",
+      "What internship opportunities is she interested in?"
     ]
   }
 }
