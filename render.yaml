@@ -3,6 +3,7 @@ services:
   - type: web
     name: cv-backend
     runtime: node
+    plan: free
     rootDir: backend
     buildCommand: npm ci && npm run build
     startCommand: npm start
